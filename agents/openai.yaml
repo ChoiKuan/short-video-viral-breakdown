@@ -1,0 +1,6 @@
+interface:
+  display_name: "短视频爆款拆解"
+  short_description: "批量拆解带货视频并交付脚本、风险与测试计划"
+  default_prompt: "使用 $short-video-viral-breakdown 拆解这些短视频素材，并把完整结果交付到飞书。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,4 @@
+interface:
+  display_name: "TVC Video Recreation Script"
+  short_description: "逐镜复刻产品广告片，校对手绘构图与时码，交付飞书分镜表"
+  default_prompt: "用 $tvc-video-recreation-script 按参考片的实际切点和构图制作换品仿拍脚本，逐镜标明字幕与动作。"
